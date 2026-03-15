@@ -1,15 +1,15 @@
 // SPDX-License-Identifier: Apache-2.0
 
-use crate::config::MofaConfig;
-use crate::dashscope::DashscopeClient;
-use crate::deepseek_ocr::DeepSeekOcrClient;
-use crate::gemini::{BatchImageRequest, GeminiClient};
-use crate::layout::{
+use mofa_lib::config::MofaConfig;
+use mofa_lib::dashscope::DashscopeClient;
+use mofa_lib::deepseek_ocr::DeepSeekOcrClient;
+use mofa_lib::gemini::{BatchImageRequest, GeminiClient};
+use mofa_lib::layout::{
     extract_text_layout, extract_text_layout_deepseek, refine_text_layout, NO_TEXT_INSTRUCTION, SH,
     SW,
 };
-use crate::pptx::{self, ImageOverlay, SlideData, TextOverlay};
-use crate::style::Style;
+use mofa_lib::pptx::{self, ImageOverlay, SlideData, TextOverlay};
+use mofa_lib::style::Style;
 use eyre::Result;
 use serde::Deserialize;
 use std::path::{Path, PathBuf};

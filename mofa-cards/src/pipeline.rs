@@ -1,8 +1,8 @@
 // SPDX-License-Identifier: Apache-2.0
 
-use crate::config::MofaConfig;
-use crate::gemini::{BatchImageRequest, GeminiClient};
-use crate::style::Style;
+use mofa_lib::config::MofaConfig;
+use mofa_lib::gemini::{BatchImageRequest, GeminiClient};
+use mofa_lib::style::Style;
 use eyre::Result;
 use serde::Deserialize;
 use std::path::{Path, PathBuf};

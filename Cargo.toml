@@ -1,0 +1,10 @@
+[workspace]
+resolver = "2"
+members = [
+    "mofa-lib",
+    "mofa-slides",
+    "mofa-cards",
+    "mofa-comic",
+    "mofa-infographic",
+    "mofa-video",
+]
